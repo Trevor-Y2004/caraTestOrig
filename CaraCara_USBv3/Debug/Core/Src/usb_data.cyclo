@@ -1,0 +1,7 @@
+../Core/Src/usb_data.c:26:6:USB_SendData	1
+../Core/Src/usb_data.c:44:6:USB_ControlPullup	2
+../Core/Src/usb_data.c:56:6:USB_UpdateMotorsFromUSB	2
+../Core/Src/usb_data.c:71:6:USB_UpdateKillStateFromUSB	2
+../Core/Src/usb_data.c:83:6:USB_UpdatePowerStateFromUSB	3
+../Core/Src/usb_data.c:89:6:USB_TransmitRGBLed	4
+../Core/Src/usb_data.c:108:6:USB_ClearMotorData	2

@@ -1,0 +1,7 @@
+../Core/Src/usb_data.c:26:6:USB_SendData	40	static
+../Core/Src/usb_data.c:44:6:USB_ControlPullup	16	static
+../Core/Src/usb_data.c:56:6:USB_UpdateMotorsFromUSB	16	static
+../Core/Src/usb_data.c:71:6:USB_UpdateKillStateFromUSB	16	static
+../Core/Src/usb_data.c:83:6:USB_UpdatePowerStateFromUSB	16	static
+../Core/Src/usb_data.c:89:6:USB_TransmitRGBLed	56	static
+../Core/Src/usb_data.c:108:6:USB_ClearMotorData	16	static

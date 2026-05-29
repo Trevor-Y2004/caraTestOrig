@@ -1,0 +1,2 @@
+../Core/Src/interface.c:23:6:Interface_ButtonPressedEvent	32	static
+../Core/Src/interface.c:69:6:Interface_HandleKillState	16	static
